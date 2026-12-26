@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gen-Z Neural-X | Dental Demo Suite</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background: #f4f7f9;
+        color: #0f172a;
+        display: flex;
+        min-height: 100vh;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+      }
+      .card {
+        max-width: 680px;
+        width: 100%;
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 16px;
+        padding: 32px;
+        box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+      }
+      .badge {
+        display: inline-block;
+        font-size: 12px;
+        font-weight: 600;
+        padding: 4px 10px;
+        border-radius: 999px;
+        background: #fef3c7;
+        color: #92400e;
+        border: 1px solid #fde68a;
+      }
+      h1 {
+        margin: 12px 0 8px;
+        font-size: 24px;
+      }
+      p {
+        color: #475569;
+        font-size: 14px;
+        line-height: 1.6;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 16px;
+        margin-top: 20px;
+      }
+      .box {
+        border: 1px solid #e2e8f0;
+        border-radius: 12px;
+        padding: 16px;
+        background: #f8fafc;
+      }
+      .box h2 {
+        margin: 0 0 6px;
+        font-size: 16px;
+      }
+      code {
+        background: #e2e8f0;
+        padding: 2px 6px;
+        border-radius: 6px;
+        font-size: 13px;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <span class="badge">VERCEL MONOREPO SETUP REQUIRED</span>
+      <h1>Gen-Z Neural-X — Dental Demo Suite</h1>
+      <p>
+        This repository contains <strong>two separate Next.js applications</strong>.
+        In your Vercel Project Settings &rarr; <strong>General &rarr; Root Directory</strong>,
+        select one of the folders below and click <strong>Redeploy</strong>:
+      </p>
+      <div class="grid">
+        <div class="box">
+          <h2>1. DentFlow Clinic</h2>
+          <p>Set Root Directory to: <code>dentflow-clinic</code></p>
+          <p>Admin: <code>admin@brightsmile.demo</code> / <code>DemoAdmin@2026</code></p>
+        </div>
+        <div class="box">
+          <h2>2. DentFlow Commerce</h2>
+          <p>Set Root Directory to: <code>dentflow-commerce</code></p>
+          <p>Admin: <code>admin@dentalpro.demo</code> / <code>DemoAdmin@2026</code></p>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
