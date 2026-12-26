@@ -5,6 +5,13 @@ import {
   validateDemoAdminCredentials,
 } from "@/lib/admin-auth";
 
+function isHttpsRequest(request: Request): boolean {
+  return (
+    request.headers.get("x-forwarded-proto") === "https" ||
+    request.url.startsWith("https://")
+  );
+}
+
 export async function POST(request: Request) {
   try {
     const body = (await request.json()) as {
@@ -26,6 +33,7 @@ export async function POST(request: Request) {
     response.cookies.set(ADMIN_COOKIE_NAME, token, {
       httpOnly: true,
       sameSite: "lax",
+      secure: isHttpsRequest(request),
       path: "/",
       maxAge: 60 * 60 * 4,
     });
