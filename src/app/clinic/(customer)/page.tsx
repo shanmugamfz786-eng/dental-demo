@@ -6,7 +6,6 @@ import {
   CalendarDays,
   Clock,
   ShieldCheck,
-  Sparkles,
   Stethoscope,
   UserCheck,
 } from "lucide-react";
@@ -175,14 +174,9 @@ export default function CustomerHomePage() {
               className="flex flex-col justify-between p-5 transition-colors hover:border-teal-200"
             >
               <div className="flex items-start justify-between gap-3">
-                <div className="flex items-center gap-2.5">
-                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-teal-50 text-teal-700">
-                    <Sparkles className="h-4 w-4" />
-                  </div>
-                  <h3 className="text-sm font-semibold text-slate-900">
-                    {cat.name}
-                  </h3>
-                </div>
+                <h3 className="text-sm font-semibold text-slate-900">
+                  {cat.name}
+                </h3>
                 <Badge variant="neutral">
                   From {formatInr(cat.defaultFeeInr)}
                 </Badge>
